@@ -1,2 +1,4 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","16024","Login @master @sanity @regression","chromium","2026-06-25","passed","2026-06-25","","Login.spec.ts","",""
+"","15615","Fill registration Form @master @sanity @regression","chromium","2026-06-25","passed","2026-06-25","","Registration.spec.ts","",""
 "","6518","User logout test @master @regression","chromium","2026-06-25","passed","2026-06-25","","Logout.spec.ts","",""

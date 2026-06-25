@@ -1,1 +1,1 @@
-[]
+[{"name":"Jenkins","type":"jenkins","url":"http://localhost:8080/","buildOrder":2,"buildName":"Playwright SDET Framework Local project #2","buildUrl":"http://localhost:8080/job/Playwright%20SDET%20Framework%20Local%20project/2/display/redirect","reportName":"AllureReport","reportUrl":"http://localhost:8080/job/Playwright%20SDET%20Framework%20Local%20project/2/allure"}]

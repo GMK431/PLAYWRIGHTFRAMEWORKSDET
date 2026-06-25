@@ -1,1 +1,1 @@
-[{"data":{"duration":6518}}]
+[{"buildOrder":2,"reportUrl":"http://localhost:8080/job/Playwright%20SDET%20Framework%20Local%20project/2/allure","reportName":"AllureReport","data":{"duration":6633398}},{"buildOrder":1,"reportUrl":"http://localhost:8080/job/Playwright%20SDET%20Framework%20Local%20project/1/allure","reportName":"AllureReport","data":{"duration":1695652}}]
